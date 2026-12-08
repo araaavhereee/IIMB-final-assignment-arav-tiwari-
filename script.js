@@ -72,37 +72,37 @@ const SERVICES_DATA = [
 
 const GALLERY_ITEMS = [
   {
-    src: "assets/images/salon/salon-interior-main.jpeg",
+    src: "salon-interior-main.jpeg",
     alt: "Interior view of The Urban Crown Salon showing reclining barber chairs, illuminated mirrors, wash station, and marble-patterned interior",
     caption: "Grooming Lounge & Seating — Air-conditioned interior at Ravidas Gate, Lanka"
   },
   {
-    src: "assets/images/salon/salon-grooming-station.jpeg",
+    src: "salon-grooming-station.jpeg",
     alt: "Styling trolley, hair dryer, beard care liquids, and wall-mounted price list inside The Urban Crown Salon",
     caption: "Grooming Station & Care Products — Stocked tools and grooming essentials"
   },
   {
-    src: "assets/images/salon/salon-storefront-night.jpeg",
+    src: "salon-storefront-night.jpeg",
     alt: "Evening exterior of The Urban Crown Salon showing the main illuminated signboard and glass entrance",
     caption: "Lanka Storefront — Illuminated entrance on Trama Center Road"
   },
   {
-    src: "assets/images/salon/salon-bhu-standee.jpeg",
+    src: "salon-bhu-standee.jpeg",
     alt: "The Urban Crown Salon standee board highlighting 15% discount for BHU students and core grooming services",
     caption: "BHU 15% Student Discount Board — Available on all services with valid student ID"
   },
   {
-    src: "assets/images/salon/salon-door-emblem.jpeg",
+    src: "salon-door-emblem.jpeg",
     alt: "Close-up of the custom bearded gentleman and scissors decal on the glass entrance of the salon",
     caption: "Entrance Glass Emblem — Custom barber artwork at the salon entrance"
   },
   {
-    src: "assets/images/salon/salon-exterior-wide.jpeg",
+    src: "salon-exterior-wide.jpeg",
     alt: "Wide evening view of The Urban Crown Salon exterior showing the air-conditioned salon interior and signage",
     caption: "Ravidas Gate Location — Nagwan Chauraha, Lanka, Varanasi"
   },
   {
-    src: "assets/images/salon/salon-price-list.jpeg",
+    src: "salon-price-list.jpeg",
     alt: "Printed price list displayed inside The Urban Crown Salon showing service categories and rates",
     caption: "In-Salon Price Menu Display — Online menu reflects the official listed service rates"
   }
